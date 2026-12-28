@@ -6,13 +6,21 @@ A mod of the Incentive Spectrum game Castle Master for the ZX Spectrum Next. It 
 
 Your brother or sister is a prisoner in Castle Eternity. Find the ten keys, destroy the spirits, and get past the Magister.
 
-## Get the original
+## Get the game
 
-The program needs the disk image `Castle Master.dsk`, 194816 bytes, in the folder of the NEX. When it is not there, the first run downloads it through the Next's WiFi and saves it. Later runs need no network. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
+The game is on SPUN, the Next's package manager: [Castle Master Enhancer](https://spun.nextbestnetwork.com/catalogue/s21phx). On a Next with SPUN:
+
+```
+.spun get s21phx
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/s21phx/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/castle_master](https://www.stalepixels.com/dev/spooge/castle_master/).
+
+The first run downloads the original disk image through the Next's WiFi and saves it as `Castle Master.dsk`, beside the NEX. Later runs need no network. You can also put the file there yourself. It is 194816 bytes. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
 ## Play
 
-Copy `CastleMaster.nex` to a folder on the SD card and open it in the NextZXOS Browser. Choose the prince or the princess with 1 or 2 and press ENTER. Then choose the controls with 1 to 4 and press ENTER.
+Open `CastleMaster.nex` in the NextZXOS Browser. Choose the prince or the princess with 1 or 2 and press ENTER. Then choose the controls with 1 to 4 and press ENTER.
 
 | Key | |
 |---|---|
