@@ -1,0 +1,4 @@
+# no original, # network
+# The program must fetch the original from the server and then start.
+seconds 75
+snap 12 30 50 60 70
